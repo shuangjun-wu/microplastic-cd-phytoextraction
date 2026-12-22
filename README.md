@@ -1,4 +1,4 @@
-# Microplastics bypass evolved cadmium defences through rhizosphere nitrogen limitation to impair metal-tolerant plants
+# Rhizosphere nitrogen limitation drives microplastic-induced growth suppression in metal-tolerant plants
 
 Shuangjun Wu, Shaohua Chu, Yaowei Chi, Xianzhong Ma, Kuan Fang, Ting Xu, Dan Zhang\*, Pei Zhou\*
 
